@@ -1,0 +1,14 @@
+name: Windows build
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: .\build.cmd test
+      - uses: actions/upload-artifact@v4
+        with:
+          name: TailBoard-windows-x64
+          path: bin/TailBoard.exe
