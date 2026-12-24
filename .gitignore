@@ -4,5 +4,10 @@ obj/
 *.user
 *.log
 panels.xml*
+.ssh/
+*.key
+*.ppk
+*.pfx
+.env.*
 *.pem
 .env
