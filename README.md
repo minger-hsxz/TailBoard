@@ -1,8 +1,10 @@
 # TailBoard
 
-A lightweight Windows dashboard for monitoring remote logs and GPU usage over SSH.
+**中文** | [English](README.en.md)
 
-在一个窗口里同时查看多台 Linux 服务器的日志和 GPU 状态。默认四格，每格独立连接，可添加或移除窗口。界面为简体中文。
+轻量 Windows 看板，通过 SSH 同时查看多台 Linux 服务器的日志和 GPU 状态。默认四格，每格独立连接，可添加或移除窗口。界面为简体中文。
+
+![TailBoard 示例：同时查看远程日志和 GPU 占用](docs/screenshot.png)
 
 ## 快速开始
 
